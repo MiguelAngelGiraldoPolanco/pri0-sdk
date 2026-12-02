@@ -16,7 +16,7 @@ def test_masking_for_all_supported_countries():
     )
 
     real_data_samples = {
-        "ES": "Mi DNI es 12345678Z y mi teléfono el 612345678",
+        "ES": "Mi DNI es 12345678Z y mi movil el 612345678",
     }
 
     for country_code in countries_found:
